@@ -1,32 +1,21 @@
 {
     "manifest_version": 2,
-    "name": "t3m4",
-    "version": "0.1",
-    "description": "Browser extension that sends browser state to c3po.",
-    "permissions": [
-        "tabs",
-        "storage",
-        "<all_urls>",
-        "webRequest",
-        "webRequestBlocking",
-        "*://*/*"
-    ],
-    "background": {
-        "scripts": ["background.js"],
-        "persistent": false
+    "name": "T3-M4",
+    "version": "1.0",
+    "description": "Utility Droid",
+    "permissions": ["tabs", "activeTab"],
+    "browser_action": {
+      "default_popup": "popup.html",
+      "default_icon": "assets/t3m4.png"
     },
-    "content_scripts": [{
+    "content_scripts": [
+      {
         "matches": ["<all_urls>"],
         "js": ["content.js"]
-    }],
-    "browser_action": {
-        "default_popup": "popup.html",
-        "default_title": "t3m4",
-        "default_icon": {
-        "16": "assets/t3m4.png",
-        "32": "assets/t3m4.png",
-        "48": "assets/t3m4.png"
-        }
+      }
+    ],
+    "icons": {
+      "64": "assets/t3m4.png"
     }
-}
+  }
   

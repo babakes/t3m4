@@ -1,8 +1,8 @@
-chrome.runtime.onInstalled.addListener(() => {
+browser.runtime.onInstalled.addListener(() => {
     console.log("t3m4 is ready!");
 });
 
-chrome.webRequest.onBeforeRequest.addListener(
+browser.webRequest.onBeforeRequest.addListener(
     (details) => {
         if (details.method === "POST") {
         console.log("Captured POST request:", details);
@@ -11,4 +11,3 @@ chrome.webRequest.onBeforeRequest.addListener(
     { urls: ["<all_urls>"] },
     ["requestBody"]
 );
-  
